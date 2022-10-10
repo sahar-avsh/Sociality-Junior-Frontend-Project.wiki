@@ -39,3 +39,22 @@
 1. Format —> Date and time are too close to each other and there is no departing figure to separate them from each other
 
 
+***
+
+
+# Post text
+<img width="416" alt="Screen Shot 2022-10-10 at 20 58 18" src="https://user-images.githubusercontent.com/68889066/194926776-36c9aedd-32f1-4c7d-87b5-892faaf9f02a.png">
+
+### Power points: 
+1. Display —> Since the post text is at the second priority comparing to the picture, it has been a good idea to display it with a medium gray, which is not as plain as the action icons and not as bold as the account’s name. 
+
+### Weak points: 
+1. Position —> Because the brain processes visuals quickly, images often succeed in capturing a reader's attention better than plain text, therefore the posts texts should have been placed below the picture.
+
+# Post media:
+### WeakPoints: 
+1. Position —> Placing the picture in the middle of the page, where every other items starts from the left, is somehow disrupting the composition. The picture shall either cover the whole media area or get placed on the left.    
+
+
+
+
