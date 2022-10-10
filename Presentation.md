@@ -57,4 +57,38 @@
 
 
 
+***
+
+
+# Post statistics
+<img width="213" alt="Screen Shot 2022-10-10 at 21 01 41" src="https://user-images.githubusercontent.com/68889066/194927498-60b9a268-982c-4867-ad9d-5fca896a79ba.png">
+
+
+### Power points: 
+1. Position —>It has been placed on the left part of the page aligned with other items, which is aesthetically pleasing. Besides the post statistic icons have been separated from each other by a reasonable distance.
+### Weak points: 
+1. Display —> Color theme of the statistical items is stronger than the post text, which should have been low-key lighter, as they are not more important than the post content.
+
+
+
+***
+
+# Post Status & Type
+<img width="83" alt="Screen Shot 2022-10-10 at 21 12 18" src="https://user-images.githubusercontent.com/68889066/194928790-1dcc3fe4-e4d8-4bb0-ad12-34c2404fb841.png">
+
+### Power points: 
+1. Position —> Our app is a platform to organize a specific brand’s posts on different social medias, therefore, the name of the social media and the type are of a great importance, that’s why placing them at the most left of the page is a wise move.
+### WeakPoints: 
+1. Post Type —> Social media platform in this post, has not been displayed in its right place(left most section), and instead had been displayed on top of the brand’s logo.
+
+# My color preference: The green tone is referred to scheduled post, meaning that this post has been confirmed and ready for publishing, which is a wise idea as green displays safety, passing and progress. I would have definitely picked green as well but I’d picked a tone that would match the whole website’s design theme.
+    
+
+
+    
+
+
+
+
+
 
