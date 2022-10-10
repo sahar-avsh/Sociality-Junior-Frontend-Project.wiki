@@ -81,7 +81,8 @@
 ### WeakPoints: 
 1. Post Type —> Social media platform in this post, has not been displayed in its right place(left most section), and instead had been displayed on top of the brand’s logo.
 
-# My color preference: The green tone is referred to scheduled post, meaning that this post has been confirmed and ready for publishing, which is a wise idea as green displays safety, passing and progress. I would have definitely picked green as well but I’d picked a tone that would match the whole website’s design theme.
+# My color preference:
+The **green** tone is referred to a scheduled post, meaning that this post has been _confirmed_ and _ready for publishing_, which is a wise idea as green displays **safety**, **pass** and **progress**. I would have definitely picked green as well but I’d picked a tone that would _match the whole website’s design theme_.
     
 
 
