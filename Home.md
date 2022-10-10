@@ -1,6 +1,6 @@
 Welcome to the Sociality-Junior-Frontend-Project wiki!
 
-Here you can see the presentation for **criticizing** the below picture.
+Here you can see the [presentation](https://github.com/sahar-avsh/Sociality-Junior-Frontend-Project/wiki/Presentation) for **criticizing** the below picture.
 
 ***
 
